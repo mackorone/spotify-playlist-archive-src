@@ -22,9 +22,9 @@ click==8.1.8
     # via pyre-check
 dataclasses-json==0.5.7
     # via pyre-check
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
-filelock==4.2.4
+filelock==4.7.0
     # via
     #   python-discovery
     #   virtualenv
@@ -34,9 +34,9 @@ frozenlist==1.8.0
     #   aiosignal
 identify==2.6.20
     # via pre-commit
-idna==3.20
+idna==3.22
     # via yarl
-libcst==1.9.0
+libcst==1.10.0
     # via pyre-check
 marshmallow==3.26.2
     # via
@@ -44,19 +44,19 @@ marshmallow==3.26.2
     #   marshmallow-enum
 marshmallow-enum==1.5.1
     # via dataclasses-json
-multidict==7.1.0
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via typing-inspect
-nodeenv==1.11.0
+nodeenv==1.12.0
     # via pre-commit
-packaging==26.3
+packaging==26.4
     # via
     #   marshmallow
     #   virtualenv
-platformdirs==4.13.5
+platformdirs==4.16.0
     # via virtualenv
 pre-commit==4.7.0
     # via -r requirements/requirements-dev.in
@@ -68,9 +68,9 @@ psutil==7.2.2
     # via
     #   pyre-check
     #   testslide
-pydantic==2.14.1
+pydantic==2.14.4
     # via -r requirements/requirements.in
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via pydantic
 pygments==2.21.0
     # via testslide
@@ -78,15 +78,15 @@ pyre-check==0.10.0
     # via -r requirements/requirements-dev.in
 pyre-extensions==0.0.32
     # via pyre-check
-pyrefly==1.4.0
+pyrefly==1.5.3
     # via pyre-check
-python-discovery==1.6.4
+python-discovery==1.9.15
     # via virtualenv
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via pre-commit
 pyyaml-ft==8.0.0
     # via libcst
-ruff==0.17.2
+ruff==0.17.8
     # via -r requirements/requirements-dev.in
 tabulate==0.10.0
     # via pyre-check
@@ -111,9 +111,9 @@ typing-inspect==0.9.0
     #   dataclasses-json
     #   pyre-check
     #   pyre-extensions
-typing-inspection==0.4.4
+typing-inspection==0.4.5
     # via pydantic
-virtualenv==21.14.13
+virtualenv==21.19.0
     # via pre-commit
 yarl==1.25.1
     # via aiohttp
